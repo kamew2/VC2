@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Breakout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-layer">
+            <div class="score-board">SCORE: <span id="score">0</span></div>
+            <div id="start-screen" class="screen visible">
+                <h1>NEON BREAKOUT</h1>
+                <p>Click or Press Space to Start</p>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h1>GAME OVER</h1>
+                <p>Click or Press Space to Restart</p>
+            </div>
+             <div id="victory-screen" class="screen hidden">
+                <h1>YOU WIN!</h1>
+                <p>Click or Press Space to Restart</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
